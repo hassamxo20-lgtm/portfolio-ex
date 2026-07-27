@@ -13,6 +13,7 @@
 
            body{
                height: 1500px;
+               overflow-x: hidden;
            }
 
             *{
@@ -30,7 +31,7 @@
                 justify-content: space-evenly;
                 align-items: center;
                 margin-top: 20px;
-                position: fixed;
+                position: static;
                 top: 0;
                 z-index: 1000;
                 background-color: transparent;
@@ -82,13 +83,23 @@
                              /* IMG CODE */
 
            img{
-              margin-top: 110px;
+
+
+                width:380px;
+                max-width:90%;
+                margin-top:120px;
+                border-radius:190px;
+                border:5px solid rgb(39,34,34);
+                transition:0.4s;
+
+
+              /* margin-top: 110px;
               max-width: 95%;
               border-radius: 190px;
               height: 60vh;
               border: 5px solid rgb(39, 34, 34);
               box-sizing: border-box;
-              transition: transform 0.4s ease;
+              transition: transform 0.4s ease; */
            }
 
            img:hover{
@@ -195,7 +206,68 @@
 /*MEDIA QUEARY*/
 
 
-      @media  (max-width: 750px) {
+
+       /* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media (max-width:300px){
+
+
+    .nav-main{
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 0;
+    }
+
+    .nav-items{
+        width: 85%;
+        text-align: center;
+        margin: 3px 0;
+    }
+
+    img{
+        width: 250px;
+        height: auto;
+        margin-top: 220px;
+    }
+
+    .main-text{
+        text-align: center;
+        line-height: 45px;
+        padding: 0 15px;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    h3{
+        font-size: 22px;
+    }
+
+    .typing{
+        font-size: 22px;
+    }
+
+    .container{
+        flex-direction: column;
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .info-p{
+        border-left: none;
+        border-top:2px solid black;
+        margin-top:15px;
+        padding-top:15px;
+        margin-left:0;
+    }
+
+}
+
+
+       /* @media  (max-width: 750px) {
         img{
             margin-top: 130px;
            }
@@ -205,7 +277,7 @@
      @media (max-width: 370px){
 
        .nav-main{
-          /* flex-direction: column; */
+          /* flex-direction: column; 
           display: inline-table;
      }
 
@@ -223,10 +295,11 @@
           width: 400px;
           margin-top: 309px;
      }
-  }
+  } */
 
   
 
+/* HEADER CODE */
 
 
       .main-cont{
@@ -248,6 +321,8 @@
          margin: 50px;
          padding: 20px;
          transition: transform 0.4s ease;
+         gap: 15px; 
+         flex-wrap:wrap;
       }
 
       .container:hover{
