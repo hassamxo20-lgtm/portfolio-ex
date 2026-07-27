@@ -3,170 +3,287 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
     <title>PORTFOLIO</title>
+</head>
     <style>
 
-            body{
+           body{
+               height: 1500px;
+           }
+
+            *{
                 margin: 0;
                 padding: 0;
-                background-color: rgb(27, 18, 18);
+                background-color: rgb(213, 201, 201);
+                font-family: Roboto, Arial;
             }
 
 
 /* nav-bar-code */
-
-            .nav-main{
+           .nav-main{
                 display: flex;
                 flex-direction: row;
                 justify-content: space-evenly;
                 align-items: center;
-                margin-top: -6px;
-                position: sticky;
+                margin-top: 20px;
+                position: fixed;
                 top: 0;
                 z-index: 1000;
-                background-color: rgb(27, 18, 18);
-                margin-bottom: 10px;
+                background-color: transparent;
+                /* margin-bottom: 10px; */
                 box-shadow: 0 5px 10px rgba(204, 188, 188, 0.2);
-
-
                 flex-wrap: wrap;
                 padding: 5px;
+                width: 100%;
             }
 
             .nav-items{
-              background: none;
-              margin-top: 25px;
+              font-family: Roboto, Arial;
+              display: inline-block;
+              text-decoration: none;
+              /* background: none; */
+              /* margin-top: 25px; */
               background-color: black;
               color: white;
-              border: 2.px solid rgb(144, 113, 113);
+              border: 2px solid rgb(144, 113, 113);
               border-radius: 50px;
               cursor: pointer;
-
-
               padding: 8px 18px;
               margin: 8px;
+              font-weight: 800;
+              font-size: 15px;
+
+              transition: transform 0.4s ease;
             }
+
+            .nav-items:hover{
+                 transform: scale(1.2);
+               box-shadow:
+               0 0 10px #cacaca,
+               0 0 20px #2f2f2f,
+               0 0 35px #cacaca;
+               cursor: pointer;
+            }
+
+            .nav-items:active{
+                transform: scale(0.9);
+                background-color: white;
+                color: black;
+                box-shadow: none;
+            }
+
 
 /* body-code */
 
-            /* .whole-body{
-              width: 200px;
-              height: 1000px;
-              border: 2px solid white;
+                             /* IMG CODE */
+
+           img{
+              margin-top: 110px;
+              max-width: 95%;
+              border-radius: 190px;
+              height: 60vh;
+              border: 5px solid rgb(39, 34, 34);
+              box-sizing: border-box;
+              transition: transform 0.4s ease;
+           }
+
+           img:hover{
+               transform: scale(1.05);
+               box-shadow:
+               0 0 10px #172122,
+               0 0 20px #070909,
+               0 0 35px #415456;
+               cursor: pointer;
+           }
+
+           img:active{
+              transform: scale(1.2) rotateY(160deg);
+           }
+
+
+ /* TYPING CODE */
+
+
+           h1,h3{
+              color: #000000;
+              font-family: Roboto;
+              margin-left: 20px;
+              
+           }
+
+           h1 span{
+              color: #b74b4b;
+           }
+
+           section{
               display: flex;
               flex-direction: row;
               align-items: center;
-              color: whitesmoke;
-              margin-top: 30px;
-              
-            }*/
-
-
-            .section{
-              /* display: flex;
-              min-height: 100vh;
-              min-width: 200px; */
-              /* display: flex;
               justify-content: center;
-              align-items: center; */
-              /* margin-left: -190px;
-              margin-right: -190px; */
+           }
 
-              width: 90%;
-              max-width: 600px;
-              max-height: 1000hv;
-              color: whitesmoke;
-              margin-top: 40px;
-              border: 15px solid rgb(98, 75, 75);
-              border-radius: 10px;
-              margin-left: auto;
-              margin-right: auto;
-              
+           .main-text{
+             margin-top: 20px;
+             display: flex;
+             flex-direction: column;
+             line-height: 6vh;
+          }
+
+
+
+
+
+           .typing-text{
+             font-size: 34px;
+             font-weight: 600;
+             min-width: 280px;
+         }
+
+          .typing span{
+            position: relative;
+         }
+
+          .typing span::before{
+           content: "software Developer";
+           color: #b74b4b;
+           animation: words 10s infinite;
+         }
+
+         .typing span::after{
+           content: "";
+          /* background-color: rgb(231, 205, 205); */
+           position: absolute;
+           width: calc(100% + 8px);
+           height: 100%;
+           border-left: 3px solid rgb(1, 1, 1);
+           right: -8;
+           animation: cursor 0.7s infinite;
+         }
+
+        @keyframes cursor{
+           to{
+              border-left: 3px solid #b74b4b;
+             }
+        }
+
+       @keyframes words{
+          0%, 20%{
+              content: "Web Developer";
             }
-
-            .lorem1{
-              margin: 10px ;
-              text-align: center;
-              border: 2px solid red;
+         21%, 40%{
+              content: "Developer";
             }
-
-            .lorem2{
-              margin: 8px;
-              border: 2px solid lavender;
-              text-align: center;
+         41%, 60%{
+              content: "Web Designer";
             }
-
-            .lorem3{
-              margin: 30px;
-              border: 2px solid pink;
-              text-align: center;
+         61%, 80%{
+              content: "CINIPHLIE";
             }
-
-            .footer{
-              color: white;
-              background-color: black;
-              cursor: pointer;
-              border: 2.px solid rgb(144, 113, 113);
-              border-radius: 50px;
-              padding: 10px 20px;
+         81%, 100%{
+              content: "HUMAN";
             }
-
-            footer{
-              display: flex;
-              justify-content: center;
-              margin-bottom: 20px;
-            }
+         }
 
 
+          
 
 
-            @media (max-width: 350px){
+/*MEDIA QUEARY*/
 
-    .nav-main{
-        flex-direction: column;
-    }
 
-    .section{
-        width: 95%;
-        border-width: 8px;
-    }
+      @media  (max-width: 750px) {
+        img{
+            margin-top: 130px;
+           }
+    
+     }
 
-    .nav-items{
-        width: 90%;
-    }
+     @media (max-width: 370px){
 
-    .footer{
-        width: 90%;
-    }
-}
+       .nav-main{
+          /* flex-direction: column; */
+          display: inline-table;
+     }
 
+       .section{
+          width: 95%;
+          border-width: 8px;
+     }
+
+       .nav-items{
+          width: 90%;
+     }
+
+       img{
+          max-width: 95%;
+          width: 400px;
+          margin-top: 309px;
+     }
+  }
+
+  
+
+
+
+      .main-cont{
+          padding: 100px 0 70px;
+          margin: auto;
+      }
+     
+
+      .container{
+        
+         border:2px solid rgb(48, 42, 42);
+         border-radius:10px;
+         overflow: hidden;
+         box-shadow:0 20px 60px -20px rgba(0,0,0,0.6);
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         text-align: center;
+      }
+    
+     
 
     </style>
 </head>
 <body>
     <div class="nav-main">
-            <div><button class="nav-items">HOME</button></div>
-            <div><button class="nav-items">INFO</button></div>
-            <div><button class="nav-items">PROJECTS</button></div>
-            <div><button class="nav-items">EXPERIENCE</button></div>
-            <div><button class="nav-items">CONTACT</button></div>
+            <a href="#" class="nav-items">HOME</a>
+            <a href="#info-me" class="nav-items">INFO</a>
+            <a href="" class="nav-items">PROJECTS</a>
+            <a href="" class="nav-items">EXPERIENCE</a>
+            <a href="" class="nav-items">CONTACT</a>
     </div>
 
-<section class="section">
-    <div class="whole-body">
-           
-           <div class="lorem1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Excepturi laudantium officia nulla distinctio dolor dignissimos, saepe incidunt commodi, architecto ab rem voluptates, delectus sequi ullam vero exercitationem harum accusamus laborum. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quisquam reprehenderit reiciendis ad quasi itaque labore dolore eveniet aliquid velit dicta, ducimus natus commodi laudantium ratione deserunt sit et quod dolores distinctio cumque porro! Totam tempore voluptatem repellat corporis, fugiat qui eius aliquam quisquam natus, id sunt! Reiciendis quae aperiam ratione.</div>
-           <div class="lorem2">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatem ex perspiciatis adipisci hic quas asperiores odio necessitatibus eum cum expedita dignissimos sint, doloribus alias, officiis laudantium repellat obcaecati. Ratione dolores nemo perspiciatis ab similique eveniet repellendus minus, nulla, repudiandae corporis magni pariatur? Culpa at modi vel neque animi facere delectus voluptatum? Eos harum magni possimus, expedita nisi alias pariatur id ipsam optio vel? Consequuntur saepe velit atque minima, aperiam labore. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque quod vel dignissimos autem iste facilis, esse eligendi maiores ut dolores sequi rem aspernatur dolorem voluptas sapiente tempora, quidem ex voluptatem quisquam excepturi dolor reiciendis nihil. Quae aliquam reiciendis aperiam. Iusto, beatae corrupti totam, aspernatur molestias sapiente, magni odit labore ad delectus reprehenderit deleniti magnam reiciendis at officia ullam officiis qui alias id nemo sed nisi ab eum. Deleniti labore incidunt nostrum. Quaerat fugit neque ipsam optio velit, adipisci, consequuntur temporibus doloremque accusamus dolores, nobis tempore eos. Iure molestiae atque esse eum maiores voluptas ullam in. Blanditiis amet cupiditate ex deleniti?</div>
-           <div class="lorem3">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, quis. Consequatur, culpa veritatis dolores error quo qui, vel reiciendis eos sequi repellat sunt nisi nesciunt? Nemo ipsum dolorem magnam enim repudiandae fuga ea velit, quidem soluta fugiat? Incidunt laboriosam labore nisi veritatis non, amet consequuntur id earum vero, quod iure voluptates facere odio at obcaecati, aspernatur aperiam. Et facilis, illo repellendus perspiciatis rem deserunt quidem magni autem sunt at minima? Natus pariatur cupiditate provident modi nostrum eveniet laboriosam blanditiis minima officiis atque. Hic, nostrum! Aliquam optio quam vitae nemo quae similique repudiandae ipsa impedit in praesentium a odit adipisci doloremque accusantium neque, eaque autem nostrum eos maxime saepe ad quaerat ab atque nihil? Deleniti eius accusantium blanditiis alias nemo est autem quos, sapiente mollitia, quia ducimus eaque neque adipisci, numquam inventore eum. Magni aperiam tempora autem voluptatum, quasi labore, architecto molestiae quaerat iste nam magnam rem fugiat! Enim amet dignissimos maxime doloremque? Ad natus quaerat sint ducimus, dolores reprehenderit commodi autem hic totam voluptates reiciendis alias rerum doloremque cupiditate explicabo. Rerum qui, laudantium voluptates libero nisi saepe voluptas voluptate natus consequatur! Numquam ipsa, vero consequatur sunt, id dignissimos, facilis corporis laudantium quibusdam quia laboriosam! Magni asperiores quibusdam velit dolore. Sequi voluptate quibusdam quas exercitationem mollitia obcaecati, ea odit corporis nemo officia cupiditate ducimus. Illo nesciunt quibusdam voluptas quam ipsum exercitationem quia non! Reiciendis quod, perferendis fugiat repudiandae est quis, quasi rem possimus molestiae veniam similique, unde cum autem voluptatum incidunt. Quae, repellendus saepe et asperiores adipisci consequatur. Soluta, nihil laudantium. Provident nobis explicabo asperiores ullam quae autem, minus ad voluptate temporibus quis iure facilis, ex aliquam cumque eveniet. Iure saepe numquam facilis reprehenderit explicabo ducimus quaerat non quisquam assumenda autem quas, ab exercitationem nobis perferendis laborum sint quidem aliquam! Atque repudiandae quod distinctio fugiat odio hic quidem placeat, totam voluptatem.
-           </div>
-    </div>
+    <section class="main-img">
 
-       <footer>
-           <button class="footer">contact: 555-555-444</button>
-       </footer>
+          <img width="380" src="download.webp" alt="fsr">
 
-</section>
+    </section>
+
+    <section class="main-text">
+
+          <h1>HI! It's <span>KABIR</span></h1>
+          <h3 class="typing">I AM A <span></span></h3>
+
+    </section>
+
+    <header id="info-me" class="main-cont">
+
+          <div class="container">
+
+             <h1>Hello My name is <span>KABIR</span></h1>
+             <p>I am a professional web designer. And a software engenieer. I am from pakistan And i work in <b style="color: rgb(11, 10, 20);">"HTML" "CSS" JAVASCRIPT" "PYTHON" & "C"</b></p>
+
+          </div>
+
+    </header>
+  
 
 
 </body>
